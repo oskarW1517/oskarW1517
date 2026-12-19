@@ -9,7 +9,7 @@
 - 🛠️ Also: **C++ / C# / Unity, Arduino, Qt GUIs**, git & testing (unittest, Postman)
 - 🔧 **Hands-on IT:** after uni I built and ran an e-commerce store; worked as an IT technician in a printing house (engraving machines, soldering, capacitor replacement, setting up work laptops etc.), technical support (Windows installation & configuration), docker, Linux & WSL.
 - 🎓 Engineer title in Industrial Computer Science (PWr Wrocław) + IT technical high school graduate
-- 🇦🇺 English: B2 (technical documentation, comfortable communication)
+- 🇦🇺 English: B2 (technical documentation, comfortable communication), polish fluent
 
 ### Projects
 
